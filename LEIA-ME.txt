@@ -1,0 +1,26 @@
+MEU RITMO — versão 1.0
+Aplicativo de treino e alimentação em português, sem dependências externas.
+
+TESTAR NO COMPUTADOR
+Extraia o ZIP e abra index.html no Chrome, Firefox ou Edge.
+O armazenamento de arquivos locais varia conforme o navegador. Para uso permanente, prefira o endereço HTTPS hospedado.
+
+PUBLICAR GRATUITAMENTE NO GITHUB PAGES
+1. Entre em https://github.com/new e crie um repositório público chamado meu-ritmo.
+2. Na página do repositório, envie os arquivos extraídos do ZIP (não o ZIP inteiro): index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png.
+3. Confirme o envio (Commit changes).
+4. Abra Settings > Pages. Em Source, escolha Deploy from a branch. Selecione main e / (root), e clique Save.
+5. Quando o GitHub informar que a publicação está concluída, abra a URL indicada em Pages.
+Guia oficial: https://docs.github.com/pt/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+INSTALAR NO CELULAR
+iPhone: abra a URL hospedada no Safari, toque em Compartilhar, Adicionar à Tela de Início e Adicionar. Se disponível, marque Abrir como app da web.
+Android: abra a URL hospedada no Chrome, menu de três pontos > Instalar aplicativo ou Adicionar à tela inicial.
+
+PRIMEIRO ACESSO
+Abra Perfil, preencha os seus dados e salve. As metas iniciais de 1800 kcal, 130 g de proteína, 185 g de carboidratos, 60 g de gordura e 2000 ml de água são editáveis e apenas referências estimadas.
+Os alimentos são cadastrados com valores aproximados por 100 g; confira rótulos. As refeições planejadas só entram no total quando confirmadas.
+
+PRIVACIDADE
+O código do site é público no GitHub Pages. Os registros são armazenados localmente no navegador, sem conta, servidor de dados ou sincronização. Não envie backups pessoais ao GitHub. Exporte os backups no menu Perfil e guarde-os em local privado. Limpar os dados do navegador pode apagar seus registros. Não há autenticação nem bloqueio por senha; quem tiver acesso ao seu navegador poderá abrir os registros.
+A versão inicial não inclui fotos de evolução ou imagens demonstrativas dos exercícios. Há dicas textuais e edição da ficha.
